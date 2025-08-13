@@ -1,0 +1,52 @@
+
+/* styles.css - responsive, simple animations, SEO-friendly structure */
+:root{
+  --accent:#0b63b7;
+  --accent-2:#034f86;
+  --muted:#6b7280;
+  --bg:#f7fbff;
+  --text:#0f1724;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased;}
+.container{max-width:1100px;margin:0 auto;padding:20px;}
+header{background:#fff;box-shadow:0 6px 24px rgba(11,99,183,.06);position:sticky;top:0;z-index:100}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:56px;width:auto}
+.brand h1{font-size:18px;margin:0;color:var(--accent)}
+nav{display:flex;gap:12px;align-items:center}
+nav a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+nav a.active, nav a:hover{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;padding:48px 0}
+.hero-card{background:linear-gradient(180deg,#fff,#f8fbff);padding:22px;border-radius:16px;box-shadow:0 12px 40px rgba(11,99,183,.06)}
+.hero h2{font-size:34px;margin:0 0 12px;color:var(--accent)}
+.hero p{color:var(--muted);margin:0 0 16px}
+
+/* Services grid */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:white;padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(2,6,23,.04);transition:transform .32s,box-shadow .32s}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 50px rgba(2,6,23,.08)}
+.card h3{margin:0 0 8px;color:var(--accent)}
+
+/* Sections */
+section{padding:36px 0}
+.section-title{font-size:22px;margin:0 0 12px}
+
+/* Footer */
+footer{padding:24px 0;text-align:center;color:var(--muted);font-size:14px}
+
+/* Responsive */
+@media (max-width:920px){.hero{grid-template-columns:1fr}.header-inner{padding:10px}.brand img{height:48px}}
+
+/* Simple reveal animation using intersection observer */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease, transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* Small helper */
+.kv{color:var(--muted);font-size:14px}
+`
